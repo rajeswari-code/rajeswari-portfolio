@@ -142,9 +142,8 @@ function App() {
                 exploring new technologies, and applying my technical
                 skills to real-world problems.
               </p>
-
-              <a
-  href="/Rajeswari_R_Resume.pdf"
+<a
+  href="./RAJESWARI_RESUME.pdf"
   download
   className="cv-button"
 >

@@ -142,13 +142,15 @@ function App() {
                 exploring new technologies, and applying my technical
                 skills to real-world problems.
               </p>
-<a
-  href="./RAJESWARI_RESUME.pdf"
+              <a
+  href={`${import.meta.env.BASE_URL}Rajeswari_R_Academic_CV.docx`}
   download
   className="cv-button"
 >
   Download CV
 </a>
+
+              
 
             </div>
 
@@ -486,9 +488,6 @@ function App() {
         </section>
 
       )}
-
-
-      
 
     </div>
   );

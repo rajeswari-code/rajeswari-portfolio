@@ -124,25 +124,22 @@ function App() {
             <div className="content">
 
               <p className="role">
-                FULL STACK DEVELOPER
-              </p>
+  ASPIRING PhD RESEARCHER
+</p>
 
               <h1>
                 Rajeswari R
               </h1>
 
               <h2>
-                Python Developer <span>|</span> Software Developer
-              </h2>
+  Artificial Intelligence <span>|</span> Machine Learning <span>|</span> Web Technologies
+</h2>
 
               <p className="bio">
-                Computer Science graduate and MCA student with a strong
-                interest in software development, Python, and full-stack
-                web development. I enjoy building practical solutions,
-                exploring new technologies, and applying my technical
-                skills to real-world problems.
+                Computer Science graduate and MCA candidate with a strong academic background and an interest in Artificial Intelligence, Machine Learning ,Computer Vision and Web Technologies. Passionate about exploring research problems, developing intelligent systems and applying computational techniques to real-world challenges.
               </p>
-              <a
+
+<a
   href={`${import.meta.env.BASE_URL}Rajeswari_R_Academic_CV.docx`}
   download
   className="cv-button"
@@ -150,9 +147,7 @@ function App() {
   Download CV
 </a>
 
-              
-
-            </div>
+</div>
 
           </div>
 
@@ -192,34 +187,36 @@ function App() {
             </p>
 
             <h2>
-              Turning Ideas Into{" "}
-              <span>Practical Solutions</span>
+              Exploring Ideas {" "}
+              <span>Through Research</span>
             </h2>
 
             <p>
-              I am a Computer Science graduate and MCA student with a
-              strong interest in software development, Python, and
-              full-stack web development.
+              I am a Computer Science graduate and currently pursuing an online Master of Computer Applications (MCA) at SASTRA Deemed to be University, with a CGPA of 9.85/10 through Semester 2.
+
+My academic interests lie in Artificial Intelligence, Machine Learning, Deep Learning , Web Technologies and Computer Vision.
+
+
             </p>
 
             <p>
-              I enjoy building practical solutions, exploring new
-              technologies, and applying my technical skills to
-              real-world problems.
+              I enjoy exploring computational approaches, developing intelligent applications and understanding how emerging technologies can address real-world challenges.
+
+My long-term goal is to pursue doctoral research and contribute to advancements in Artificial Intelligence and Computer Science.
             </p>
 
             <div className="education-box">
 
               <div>
-                <h3>MCA</h3>
-                <p>SASTRA Deemed to be University</p>
-                <span>2027</span>
+                <h3>Master of Computer Applications (MCA online programme)</h3>
+                <p>SASTRA Deemed to be University, Thanjavur, India</p>
+                <span>2025–2027 (Expected) | CGPA: 9.85/10</span>
               </div>
 
               <div>
                 <h3>B.Sc. Computer Science</h3>
-                <p>SASTRA Deemed to be University</p>
-                <span>2025</span>
+                <p>SASTRA Deemed to be University, Kumbakonam, India</p>
+                <span>2022–2025 | CGPA: 7.95/10</span>
               </div>
 
             </div>
@@ -267,16 +264,37 @@ function App() {
               </div>
 
               <div className="skill-card">
-                <h3>Database</h3>
+                <h3>Machine Learning</h3>
+                <p>Scikit-learn</p>
+                <p>LightGBM</p>
+                <p>CatBoost</p>
+                <p>SHAP</p>
+                <p>Feature Selection</p>
+                <p>Data Preprocessing</p>
+              </div>
+
+              <div className="skill-card">
+                <h3>Computer Vision & Deep Learning</h3>
+                <p>OpenCV</p>
+                <p>Face Detection</p>
+                <p>Face Cropping</p>
+                <p>Facial Expression Recognition</p>
+                
+              </div>
+
+              <div className="skill-card">
+                <h3>Data & Analytics</h3>
                 <p>SQL</p>
-                <p>PostgreSQL</p>
+                <p>Pandas</p>
+                <p>NumPy</p>
+                <p>Jupyter Notebook</p>
               </div>
 
               <div className="skill-card">
                 <h3>Tools & Technologies</h3>
                 <p>Git & GitHub</p>
-                <p>FastAPI</p>
-                <p>SQLAlchemy</p>
+                <p>Linux</p>
+                <p>Windows</p>
                 <p>Android Studio</p>
               </div>
 
@@ -341,6 +359,30 @@ function App() {
                 >
                   View Project
                 </a>
+
+
+
+
+                <h3>
+                  Mood2Music: Facial-Expression-Based Music Recommendation
+                </h3>
+
+                <p>
+                  An independent research-oriented project exploring personalized music recommendations through webcam-based facial-expression analysis and user music preferences.
+                </p>
+
+                <div className="project-tech">
+                  <span>Completed:
+                     Webcam capture, face detection and face cropping using OpenCV.</span>
+                  <span>Planned: 
+                    CNN-based facial-expression classification, recommendation workflow and web interface.
+                  </span>
+                  <span>Technologies: 
+                    Python, OpenCV, Deep Learning.</span>
+                  
+                </div>
+
+                
 
               </div>
 
@@ -453,10 +495,9 @@ function App() {
             </h2>
 
             <p className="contact-text">
-              I'm currently exploring opportunities where I can turn my technical knowledge into real-world impact-from internships to entry-level
-  roles in software and full-stack development. I'm passionate about
-  learning, building practical solutions, and contributing to teams
-  where I can grow while creating meaningful work.
+              I am interested in pursuing doctoral research in Artificial Intelligence, Machine Learning , Web Technologies and Computer Vision.
+
+I welcome opportunities to connect with professors, researchers and academic institutions working in related areas. I am particularly interested in research discussions, potential PhD supervision and collaborative academic opportunities.
             </p>
 
             <div className="contact-details">
@@ -488,6 +529,9 @@ function App() {
         </section>
 
       )}
+
+
+      
 
     </div>
   );
